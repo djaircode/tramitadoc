@@ -3,27 +3,25 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>TramitaDOC — Protocolo e tramitação de processos para órgãos públicos</title>
-<meta name="description" content="TramitaDOC: sistema web de protocolo e tramitação de processos e documentos para órgãos públicos. Um responsável por vez, histórico completo, vistoria em campo com foto e GPS mesmo sem sinal, documentos com selo e QR Code.">
-<meta name="keywords" content="protocolo, tramitação de processos, órgão público, prefeitura, secretaria, gestão documental, vistoria em campo, Amazonas">
-<meta name="author" content="Prumo 3D Lab">
+<title>Tramita360 — Atendimento, protocolo e tramitação de processos para órgãos públicos</title>
+<meta name="description" content="Tramita360 (v1.99.66): sistema web de atendimento, protocolo, ofícios, assinatura eletrônica e tramitação de processos para órgãos públicos. Um responsável por vez, histórico completo, vistoria offline com GPS, OCR em português e documentos com selo e QR Code.">
+<meta name="keywords" content="Tramita360, protocolo, tramitação de processos, órgão público, prefeitura, secretaria, gestão documental, ofícios, assinatura eletrônica, vistoria em campo, Amazonas">
+<meta name="author" content="Djair S Almeida">
 <meta name="theme-color" content="#0b2545">
-<!-- TODO: trocar pelo domínio definitivo -->
-<link rel="canonical" href="https://www.tramitadoc.com.br/">
+<link rel="canonical" href="https://djaircode.github.io/tramitadoc/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
-<meta property="og:site_name" content="TramitaDOC">
-<meta property="og:title" content="TramitaDOC — Do protocolo ao campo, com responsável e histórico">
-<meta property="og:description" content="Protocolo, tramitação, vistoria em campo (mesmo offline), documentos com selo e QR Code, dossiê em PDF e arquivo. Para órgãos públicos.">
-<meta property="og:url" content="https://www.tramitadoc.com.br/">
-<!-- TODO: criar imagem de compartilhamento 1200x630 (og-image.png) e publicar junto -->
-<meta property="og:image" content="https://www.tramitadoc.com.br/og-image.png">
+<meta property="og:site_name" content="Tramita360">
+<meta property="og:title" content="Tramita360 — Do protocolo ao campo, com responsável e histórico">
+<meta property="og:description" content="Atendimento, protocolo, tramitação, ofícios, assinatura eletrônica, vistoria em campo (mesmo offline), OCR em português, documentos com selo e QR Code, dossiê em PDF e arquivo. Para órgãos públicos.">
+<meta property="og:url" content="https://djaircode.github.io/tramitadoc/">
+<meta property="og:image" content="https://djaircode.github.io/tramitadoc/assets/design/logo/tramita360-logo-escuro.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="TramitaDOC — Do protocolo ao campo, com responsável e histórico">
-<meta name="twitter:description" content="Sistema de protocolo e tramitação de processos para órgãos públicos.">
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b2545'/%3E%3Cpath d='M18 14h20l10 10v26a4 4 0 0 1-4 4H18a4 4 0 0 1-4-4V18a4 4 0 0 1 4-4z' fill='%23fff'/%3E%3Cpath d='M38 14v10h10' fill='%23cfe0f7'/%3E%3Cpath d='M22 38l7 7 13-15' fill='none' stroke='%2314b8a6' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<meta name="twitter:title" content="Tramita360 — Do protocolo ao campo, com responsável e histórico">
+<meta name="twitter:description" content="Sistema de atendimento, protocolo e tramitação de processos para órgãos públicos (v1.99.66).">
+<link rel="icon" type="image/svg+xml" href="assets/design/logo/tramita360-icone.svg">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"TramitaDOC","applicationCategory":"BusinessApplication","operatingSystem":"Web","inLanguage":"pt-BR","description":"Sistema web de protocolo e tramitação de processos e documentos para órgãos públicos.","publisher":{"@type":"Organization","name":"Prumo 3D Lab","address":{"@type":"PostalAddress","addressLocality":"Manaus","addressRegion":"AM","addressCountry":"BR"}}}
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Tramita360","softwareVersion":"1.99.66","applicationCategory":"BusinessApplication","operatingSystem":"Web","inLanguage":"pt-BR","description":"Sistema web de atendimento, protocolo, ofícios, assinatura eletrônica e tramitação de processos e documentos para órgãos públicos.","author":{"@type":"Person","name":"Djair S Almeida"},"publisher":{"@type":"Organization","name":"Prumo 3D Lab","address":{"@type":"PostalAddress","addressLocality":"Manaus","addressRegion":"AM","addressCountry":"BR"}}}
 </script>
 <link rel="stylesheet" href="assets/design/tokens.css">
 <style>
@@ -324,9 +322,9 @@ footer .small{font-size:.82rem;color:#7d90ab;margin-top:18px;border-top:1px soli
 
 <header class="site">
   <div class="container nav">
-    <a class="logo" href="#topo" aria-label="TramitaDOC, início">
+    <a class="logo" href="#topo" aria-label="Tramita360, início">
       <svg aria-hidden="true"><use href="#i-logo"/></svg>
-      <span>Tramita<span class="doc">DOC</span></span>
+      <span>Tramita<span class="doc">360</span></span>
     </a>
     <nav aria-label="Principal">
       <ul id="menu">
@@ -349,33 +347,33 @@ footer .small{font-size:.82rem;color:#7d90ab;margin-top:18px;border-top:1px soli
 <section class="hero" id="topo">
   <div class="container hero-grid">
     <div>
-      <span class="pill"><span class="dot" aria-hidden="true"></span>Já em uso em uma secretaria municipal no Amazonas</span>
+      <span class="pill"><span class="dot" aria-hidden="true"></span>Versão 1.99.66 · Já em uso em uma secretaria municipal no Amazonas</span>
       <h1>Do protocolo ao campo, <span class="hl">com responsável e histórico.</span></h1>
-      <p class="lead">O TramitaDOC é o sistema web de protocolo e tramitação de processos para órgãos públicos. Cada processo tem um responsável por vez, histórico completo, vistoria com foto e GPS mesmo sem sinal, e documentos com selo e QR Code para conferência.</p>
+      <p class="lead">O Tramita360 é o sistema web de atendimento, protocolo, ofícios e tramitação de processos para órgãos públicos. Cada processo tem um responsável por vez, histórico completo, vistoria offline com GPS, assinatura eletrônica e documentos com selo e QR Code.</p>
       <div class="hero-ctas">
         <a class="btn btn-primary" href="#contato">Agendar uma demonstração</a>
-        <a class="btn btn-ghost" href="#como-funciona">Ver como funciona</a>
+        <a class="btn btn-ghost" href="apresentacao/">Ver apresentação (v1.99.66)</a>
       </div>
       <ul class="hero-checks">
-        <li><svg aria-hidden="true"><use href="#i-check"/></svg>Roda no navegador</li>
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg>Roda no navegador (claro e escuro)</li>
         <li><svg aria-hidden="true"><use href="#i-check"/></svg>Vistoria offline</li>
         <li><svg aria-hidden="true"><use href="#i-check"/></svg>Os dados são do órgão</li>
       </ul>
     </div>
 
-    <div class="mock-wrap" role="img" aria-label="Ilustração de tela do TramitaDOC com dados fictícios: processo com responsável atual, linha do tempo de tramitação e vistoria registrada.">
+    <div class="mock-wrap" role="img" aria-label="Ilustração de tela do Tramita360 com dados fictícios: processo com responsável atual, linha do tempo de tramitação e vistoria registrada.">
       <span class="mock-tag">Ilustração · dados fictícios</span>
       <div class="mock" aria-hidden="true">
-        <div class="mock-bar"><i></i><i></i><i></i><span class="url">tramitadoc · Processo 0000/2026</span></div>
+        <div class="mock-bar"><i></i><i></i><i></i><span class="url">tramita360 · Processo 0000/2026</span></div>
         <div class="mock-body">
           <div class="mock-side">
-            <div class="logo"><span>Tramita<span class="doc">DOC</span></span></div>
-            <div class="it"><b></b>Caixa de entrada</div>
+            <div class="logo"><span>Tramita<span class="doc">360</span></span></div>
+            <div class="it"><b></b>Atendimento</div>
+            <div class="it"><b></b>Minha caixa</div>
             <div class="it on"><b></b>Processos</div>
-            <div class="it"><b></b>Vistorias</div>
-            <div class="it"><b></b>Documentos</div>
-            <div class="it"><b></b>Acervo</div>
-            <div class="it"><b></b>Arquivo físico</div>
+            <div class="it"><b></b>Ofícios</div>
+            <div class="it"><b></b>Vistorias e mapa</div>
+            <div class="it"><b></b>Acervo e OCR</div>
           </div>
           <div class="mock-main">
             <div class="mock-head">
@@ -418,7 +416,7 @@ footer .small{font-size:.82rem;color:#7d90ab;margin-top:18px;border-top:1px soli
   <div class="container">
     <div class="section-head center">
       <span class="eyebrow">Vídeo</span>
-      <h2>O TramitaDOC em cerca de 2 minutos</h2>
+      <h2>O Tramita360 em cerca de 2 minutos</h2>
       <p>Telas reais do sistema, com dados de teste.</p>
     </div>
     <div class="video-wrap reveal">
@@ -434,12 +432,13 @@ footer .small{font-size:.82rem;color:#7d90ab;margin-top:18px;border-top:1px soli
 <section class="section dark" id="apresentacao">
   <div class="container present">
     <div>
-      <span class="eyebrow">Apresentação</span>
-      <h2>Veja a apresentação do produto</h2>
-      <p style="color:#b9c9df">Uma apresentação animada com o caminho do processo, o tour pelas telas, segurança e LGPD, a IA jurídica on-premise e o cronograma. Use as setas, clique ou deslize; F abre em tela cheia.</p>
+      <span class="eyebrow">Apresentações · v1.99.66</span>
+      <h2>Veja a apresentação do Tramita360</h2>
+      <p style="color:#b9c9df">Escolha entre a apresentação completa (30 telas com detalhes da v1.99.66 e versão para baixar em PDF) ou a apresentação animada v3 para reuniões rápidas. Use as setas, clique ou deslize; F abre em tela cheia.</p>
       <div class="ctas">
-        <a class="btn btn-primary" href="apresentacao/v3/">Abrir a apresentação</a>
-        <a class="btn btn-ghost" href="#cronograma">Ver o cronograma</a>
+        <a class="btn btn-primary" href="apresentacao/">Apresentação completa</a>
+        <a class="btn btn-ghost" href="apresentacao/v3/">Apresentação animada (v3)</a>
+        <a class="btn btn-ghost" href="apresentacao/Tramita360_Apresentacao.pdf" download>Baixar PDF (30 telas)</a>
       </div>
     </div>
     <div class="qr reveal">
@@ -464,7 +463,7 @@ footer .small{font-size:.82rem;color:#7d90ab;margin-top:18px;border-top:1px soli
       <div class="pain reveal"><div class="ic"><svg aria-hidden="true"><use href="#i-alert"/></svg></div><h3>Vistoria sem prova</h3><p>O fiscal foi ao local, mas não há foto, ponto no mapa nem registro de quando foi.</p></div>
     </div>
     <div class="answer reveal">
-      <p><strong>Com o TramitaDOC, cada processo tem sempre um responsável identificado</strong> e um histórico que mostra cada passo, da abertura do protocolo ao arquivamento.</p>
+      <p><strong>Com o Tramita360, cada processo tem sempre um responsável identificado</strong> e um histórico que mostra cada passo, da acolhida no balcão ao arquivamento.</p>
       <a class="btn btn-primary" href="#contato">Quero ver funcionando</a>
     </div>
   </div>
@@ -496,15 +495,15 @@ footer .small{font-size:.82rem;color:#7d90ab;margin-top:18px;border-top:1px soli
       <p>Funcionalidades que já rodam no dia a dia de uma secretaria municipal.</p>
     </div>
     <div class="grid-3">
-      <article class="card reveal"><div class="ic"><svg aria-hidden="true"><use href="#i-inbox"/></svg></div><h3>Abertura de protocolo</h3><p>Cadastro do requerente, assunto, anexos e número do processo, com registro de quem abriu e quando.</p></article>
-      <article class="card reveal"><div class="ic"><svg aria-hidden="true"><use href="#i-history"/></svg></div><h3>Tramitação com histórico</h3><p>Um responsável por vez. Cada envio, recebimento e devolução fica registrado com data, setor e motivo.</p></article>
-      <article class="card reveal"><div class="ic"><svg aria-hidden="true"><use href="#i-camera"/></svg></div><h3>Vistoria em campo</h3><p>Fotos, coordenadas GPS e atestado da vistoria, ligados ao processo. Funciona offline e sincroniza depois.</p><span class="tag">Funciona sem sinal</span></article>
-      <article class="card reveal"><div class="ic"><svg aria-hidden="true"><use href="#i-qr"/></svg></div><h3>Documentos com selo e QR Code</h3><p>Documentos emitidos levam selo e QR Code para que qualquer pessoa confira a autenticidade.</p></article>
-      <article class="card reveal"><div class="ic"><svg aria-hidden="true"><use href="#i-pdf"/></svg></div><h3>Dossiê em PDF</h3><p>Reúna o processo inteiro (histórico, anexos, vistorias e documentos) em um único PDF.</p></article>
-      <article class="card reveal"><div class="ic"><svg aria-hidden="true"><use href="#i-search"/></svg></div><h3>Busca no texto dos PDFs</h3><p>Encontre processos pelo conteúdo dos anexos, inclusive documentos digitalizados, graças ao OCR.</p></article>
-      <article class="card reveal"><div class="ic"><svg aria-hidden="true"><use href="#i-book"/></svg></div><h3>Acervo de títulos e certidões</h3><p>Consulta organizada a títulos, certidões e registros que a secretaria precisa localizar com frequência.</p></article>
-      <article class="card reveal"><div class="ic"><svg aria-hidden="true"><use href="#i-archive"/></svg></div><h3>Arquivo físico</h3><p>Controle de onde está cada caixa, empréstimos com devolução e registro de eliminação.</p></article>
-      <article class="card reveal"><div class="ic"><svg aria-hidden="true"><use href="#i-user"/></svg></div><h3>Caixa de cada servidor</h3><p>Cada pessoa vê o que está sob sua responsabilidade e o que está chegando para receber.</p></article>
+      <article class="card reveal"><div class="ic"><svg aria-hidden="true"><use href="#i-inbox"/></svg></div><h3>Atendimento e protocolo</h3><p>Acolhida e triagem no balcão com checklist de documentos obrigatórios; o número de protocolo nasce sem buracos na conversão.</p><span class="tag">v1.99.66</span></article>
+      <article class="card reveal"><div class="ic"><svg aria-hidden="true"><use href="#i-history"/></svg></div><h3>Tramitação, tarefas e ofícios</h3><p>Um responsável por vez, tarefas paralelas entre setores e ofícios elaborados com numeração oficial, conferência e assinatura eletrônica.</p></article>
+      <article class="card reveal"><div class="ic"><svg aria-hidden="true"><use href="#i-camera"/></svg></div><h3>Vistoria e mapa em campo</h3><p>Fotos, GPS, medidas por trechos e desenho de polígono editável no celular, com precisão em milímetro e validação técnica.</p><span class="tag">Funciona sem sinal</span></article>
+      <article class="card reveal"><div class="ic"><svg aria-hidden="true"><use href="#i-qr"/></svg></div><h3>Assinatura eletrônica, selo e QR</h3><p>Prévia sem selo antes de emitir, assinatura eletrônica no sistema (código HMAC) e verificação pública de autenticidade pelo QR Code.</p></article>
+      <article class="card reveal"><div class="ic"><svg aria-hidden="true"><use href="#i-pdf"/></svg></div><h3>Modelos, certidões e dossiê PDF</h3><p>Certidões em numeração única, modelos de documento em formulário e o processo inteiro reunido em um único PDF.</p></article>
+      <article class="card reveal"><div class="ic"><svg aria-hidden="true"><use href="#i-search"/></svg></div><h3>Digitalização com OCR em português</h3><p>Leitura OCR de pastas escaneadas, separação de páginas, pré-preenchimento de fichas e busca dentro do texto de todos os PDFs.</p></article>
+      <article class="card reveal"><div class="ic"><svg aria-hidden="true"><use href="#i-book"/></svg></div><h3>Acervo de títulos e certidões</h3><p>Consulta organizada a títulos, certidões e registros, com numeração única e fichas alimentadas pela digitalização.</p></article>
+      <article class="card reveal"><div class="ic"><svg aria-hidden="true"><use href="#i-archive"/></svg></div><h3>Arquivo físico e busca Ctrl+K</h3><p>Armários, prateleiras e empréstimos com foto, paleta global de busca (Ctrl+K) e interface adaptável com modo escuro suave.</p></article>
+      <article class="card reveal"><div class="ic"><svg aria-hidden="true"><use href="#i-user"/></svg></div><h3>Caixa do servidor e LGPD</h3><p>Fila pessoal com prazos, tarefas e assinaturas pendentes, visibilidade por setor, CPF mascarado e anonimização programada.</p></article>
     </div>
   </div>
 </section>
@@ -553,7 +552,7 @@ footer .small{font-size:.82rem;color:#7d90ab;margin-top:18px;border-top:1px soli
     <div class="section-head">
       <span class="eyebrow">Segurança e dados</span>
       <h2>Os dados são do órgão. Sempre.</h2>
-      <p>O TramitaDOC foi pensado para o serviço público, com atenção à Lei Geral de Proteção de Dados (LGPD).</p>
+      <p>O Tramita360 foi pensado para o serviço público, com atenção rigorosa à Lei Geral de Proteção de Dados (LGPD): CPF mascarado, fora de URLs e logs, visibilidade por setor e anonimização programada.</p>
     </div>
     <div class="grid-2">
       <div class="sec-item reveal"><div class="ic"><svg aria-hidden="true"><use href="#i-building"/></svg></div><div><h3>Propriedade dos dados</h3><p>Processos, documentos, fotos e cadastros pertencem ao órgão público, não à empresa fornecedora.</p></div></div>
@@ -594,8 +593,8 @@ footer .small{font-size:.82rem;color:#7d90ab;margin-top:18px;border-top:1px soli
     </div>
     <div class="grid-3">
       <div class="soon reveal"><span class="badge b-amber">Em breve</span><h3>Vários setores e órgãos tramitando entre si</h3><p>Processos circulando entre secretarias e setores do mesmo órgão, com o mesmo controle de responsável e histórico.</p></div>
-      <div class="soon reveal"><span class="badge b-amber">Em breve</span><h3>Assinatura eletrônica gov.br</h3><p>Integração para assinatura eletrônica com conta gov.br, conforme as regras do serviço.</p></div>
-      <div class="soon reveal"><span class="badge b-amber">Em breve</span><h3>Ofícios e memorandos</h3><p>Redação, numeração e envio de ofícios e memorandos dentro do próprio sistema.</p></div>
+      <div class="soon reveal"><span class="badge b-amber">Em breve</span><h3>Assinatura eletrônica gov.br</h3><p>Integração para assinatura eletrônica com conta gov.br, complementando a assinatura eletrônica interna já em uso.</p></div>
+      <div class="soon reveal"><span class="badge b-amber">Em breve</span><h3>IA jurídica on-premise</h3><p>Resumo de processos, sugestão de despachos e busca semântica rodando no servidor local do próprio órgão, sem enviar dados para APIs externas.</p></div>
     </div>
   </div>
 </section>
@@ -609,7 +608,7 @@ footer .small{font-size:.82rem;color:#7d90ab;margin-top:18px;border-top:1px soli
     </div>
     <div class="faq">
       <details><summary>Funciona sem internet em campo?</summary><div class="a"><p>Sim. A vistoria pode ser registrada sem sinal: fotos, localização GPS e atestado ficam guardados no aparelho e são enviados ao processo quando a conexão volta.</p></div></details>
-      <details><summary>Precisa instalar alguma coisa?</summary><div class="a"><p>Não é preciso instalar programas nos computadores. O TramitaDOC roda no navegador. Para trabalho em campo, basta um celular ou tablet com navegador atualizado.</p></div></details>
+      <details><summary>Precisa instalar alguma coisa?</summary><div class="a"><p>Não é preciso instalar programas nos computadores. O Tramita360 roda no navegador, com tema claro e modo escuro. Para trabalho em campo, basta um celular ou tablet com navegador atualizado.</p></div></details>
       <details><summary>Os dados são nossos?</summary><div class="a"><p>Sim. Os dados e documentos pertencem ao órgão público, e a exportação é garantida, inclusive ao fim do contrato.</p></div></details>
       <details><summary>Dá para começar por uma secretaria só?</summary><div class="a"><p>Sim. A implantação pode começar por uma secretaria ou setor e crescer depois, sem desligar de uma vez o que já funciona.</p></div></details>
       <details><summary>Como contratar?</summary><div class="a"><p>A contratação por órgãos públicos segue a Lei nº 14.133/2021, na modalidade ou hipótese que se aplicar a cada caso, conforme avaliação do próprio órgão e do seu jurídico. Fale com a gente para receber uma demonstração e a documentação técnica e comercial.</p></div></details>
@@ -622,15 +621,15 @@ footer .small{font-size:.82rem;color:#7d90ab;margin-top:18px;border-top:1px soli
   <div class="container contact">
     <div>
       <span class="eyebrow">Demonstração</span>
-      <h2>Veja o TramitaDOC funcionando na sua realidade</h2>
-      <p class="lead">Agende uma demonstração com dados de exemplo. Mostramos o caminho completo do processo, do protocolo à vistoria e ao arquivo.</p>
+      <h2>Veja o Tramita360 funcionando na sua realidade</h2>
+      <p class="lead">Agende uma demonstração com dados de exemplo. Mostramos o caminho completo do processo, da acolhida no balcão à vistoria, ofícios e arquivo.</p>
       <ul class="contact-list">
         <li><svg aria-hidden="true"><use href="#i-check"/></svg>Apresentação presencial ou por videoconferência</li>
         <li><svg aria-hidden="true"><use href="#i-check"/></svg>Para prefeitos, secretários e equipes de protocolo</li>
         <li><svg aria-hidden="true"><use href="#i-check"/></svg>Sem compromisso</li>
       </ul>
       <!-- TODO: substituir 5592900000000 pelo número real de WhatsApp (formato internacional, só dígitos: 55 + DDD + número) -->
-      <a class="btn btn-wa" id="wa-btn" href="https://wa.me/5592900000000?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20demonstra%C3%A7%C3%A3o%20do%20TramitaDOC." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>Falar no WhatsApp</a>
+      <a class="btn btn-wa" id="wa-btn" href="https://wa.me/5592900000000?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20demonstra%C3%A7%C3%A3o%20do%20Tramita360." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>Falar no WhatsApp</a>
     </div>
 
     <form class="f" id="form-contato" novalidate aria-describedby="form-hint">
@@ -653,12 +652,12 @@ footer .small{font-size:.82rem;color:#7d90ab;margin-top:18px;border-top:1px soli
 <footer>
   <div class="container">
     <div class="foot">
-      <a class="logo" href="#topo" aria-label="TramitaDOC, voltar ao topo"><svg aria-hidden="true"><use href="#i-logo"/></svg><span>Tramita<span class="doc">DOC</span></span></a>
-      <div class="sign">Desenvolvido por <strong style="color:#fff">TramitaDOC</strong> · Djair Silva de Almeida · <a href="apresentacao/v3/" style="color:#5eead4">Apresentação</a></div>
+      <a class="logo" href="#topo" aria-label="Tramita360, voltar ao topo"><svg aria-hidden="true"><use href="#i-logo"/></svg><span>Tramita<span class="doc">360</span></span></a>
+      <div class="sign">Desenvolvido por <strong style="color:#fff">Djair S Almeida</strong> · Tramita360 v1.99.66 · <a href="apresentacao/" style="color:#5eead4">Apresentação</a> · <a href="apresentacao/v3/" style="color:#5eead4">v3</a> · <a href="apresentacao/Tramita360_Apresentacao.pdf" style="color:#5eead4" download>PDF</a></div>
       <!-- TODO: e-mail definitivo -->
-      <a href="mailto:contato@tramitadoc.com.br">contato@tramitadoc.com.br</a>
+      <a href="mailto:contato@tramita360.com.br">contato@tramita360.com.br</a>
     </div>
-    <p class="small">© <span id="ano">2026</span> Prumo 3D Lab. Todos os direitos reservados. As telas exibidas nesta página são ilustrações com dados fictícios.</p>
+    <p class="small">© <span id="ano">2026</span> Tramita360 · Djair S Almeida / Prumo 3D Lab. Todos os direitos reservados. As telas exibidas nesta página são ilustrações com dados fictícios.</p>
   </div>
 </footer>
 
@@ -680,7 +679,7 @@ footer .small{font-size:.82rem;color:#7d90ab;margin-top:18px;border-top:1px soli
   } else { els.forEach(function(el){el.classList.add('in');}); }
 
   // Formulário -> mailto
-  var CONTACT_EMAIL='contato@tramitadoc.com.br'; // TODO: trocar pelo e-mail real de contato
+  var CONTACT_EMAIL='contato@tramita360.com.br'; // TODO: trocar pelo e-mail real de contato
   var f=document.getElementById('form-contato'), st=document.getElementById('form-status');
   f.addEventListener('submit',function(ev){
     ev.preventDefault();
@@ -688,8 +687,8 @@ footer .small{font-size:.82rem;color:#7d90ab;margin-top:18px;border-top:1px soli
     req.forEach(function(id){var el=document.getElementById(id);var ok=el.value.trim()&&(id!=='email'||/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(el.value.trim()));el.setAttribute('aria-invalid',ok?'false':'true');el.style.borderColor=ok?'':'#b42318';if(!ok&&!bad)bad=el;});
     if(bad){st.style.color='#b42318';st.textContent='Preencha os campos obrigatórios.';bad.focus();return;}
     var v=function(id){return document.getElementById(id).value.trim();};
-    var subject='Demonstração TramitaDOC — '+v('orgao')+' ('+v('municipio')+')';
-    var body='Nome: '+v('nome')+'\nÓrgão: '+v('orgao')+'\nMunicípio: '+v('municipio')+'\nE-mail: '+v('email')+'\nTelefone: '+(v('telefone')||'-')+'\n\nMensagem:\n'+(v('mensagem')||'Gostaria de agendar uma demonstração do TramitaDOC.');
+    var subject='Demonstração Tramita360 — '+v('orgao')+' ('+v('municipio')+')';
+    var body='Nome: '+v('nome')+'\nÓrgão: '+v('orgao')+'\nMunicípio: '+v('municipio')+'\nE-mail: '+v('email')+'\nTelefone: '+(v('telefone')||'-')+'\n\nMensagem:\n'+(v('mensagem')||'Gostaria de agendar uma demonstração do Tramita360.');
     window.location.href='mailto:'+CONTACT_EMAIL+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
     st.style.color='';st.textContent='Abrimos o seu e-mail com a mensagem pronta. É só enviar.';
   });
