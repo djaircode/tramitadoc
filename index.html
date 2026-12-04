@@ -112,14 +112,14 @@ header.site{position:sticky;top:0;z-index:50;background:rgba(7,26,51,.86);backdr
 .mock-bar i{width:10px;height:10px;border-radius:50%;background:#cbd5e1;display:block}
 .mock-bar i:nth-child(1){background:#f87171}.mock-bar i:nth-child(2){background:#fbbf24}.mock-bar i:nth-child(3){background:#34d399}
 .mock-bar .url{margin-left:10px;flex:1;background:#fff;border-radius:6px;padding:3px 10px;color:#64748b;font-size:11.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.mock-body{display:grid;grid-template-columns:150px 1fr;min-height:360px}
-.mock-side{background:var(--navy-800);color:#c9d7ea;padding:14px 10px;font-size:12px}
-.mock-side .logo{font-size:14px;color:#fff;margin:0 4px 16px}
-.mock-side .logo .doc{padding:0 5px;border-radius:5px}
-.mock-side div.it{padding:7px 10px;border-radius:7px;margin-bottom:2px;display:flex;align-items:center;gap:8px}
-.mock-side div.it.on{background:rgba(255,255,255,.1);color:#fff}
-.mock-side div.it b{width:6px;height:6px;border-radius:50%;background:#64748b;display:block}
-.mock-side div.it.on b{background:var(--teal-500)}
+.mock-body{display:block;min-height:360px}
+.mock-topnav{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 14px;background:#f7faff;border-bottom:1px solid var(--line)}
+.mock-topnav .logo{font-size:13.5px;color:var(--navy-800);margin:0}
+.mock-topnav .logo .doc{padding:0 5px;border-radius:5px}
+.mock-pills{display:flex;gap:4px;background:#eaf0f8;padding:3px;border-radius:999px;font-size:11px;font-weight:600;color:var(--muted)}
+.mock-pills span{padding:3px 9px;border-radius:999px}
+.mock-pills span.on{background:var(--navy-800);color:#fff}
+.mock-kbd{font-size:10.5px;font-weight:700;color:var(--navy-700);background:#fff;border:1px solid var(--line);border-radius:999px;padding:3px 8px}
 .mock-main{padding:16px 18px}
 .mock-head{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;margin-bottom:12px}
 .mock-head h4{margin:0;font-size:15px}
@@ -150,7 +150,7 @@ header.site{position:sticky;top:0;z-index:50;background:rgba(7,26,51,.86);backdr
 .fc-1{left:-28px;bottom:-24px}
 .fc-2{right:-18px;bottom:-24px}
 @media (max-width:1100px){.fc-1{left:-8px}.fc-2{right:-6px}}
-@media (max-width:560px){.mock-main{padding-bottom:16px}.mock-wrap{margin-bottom:0}.hero-ctas .btn{width:100%}.card,.pain{display:grid;grid-template-columns:44px 1fr;gap:2px 14px;padding:20px}.card .ic,.pain .ic{grid-row:span 3;width:44px;height:44px;margin:0;align-self:start}.card h3,.pain h3{margin:0 0 .25em;align-self:center}.card .tag{justify-self:start}.mock-body{grid-template-columns:1fr}.mock-side{display:none}.float-card{position:static;margin-top:12px}.mock-foot{grid-template-columns:1fr 1fr}.mock-foot .mini:last-child{grid-column:1/-1}}
+@media (max-width:560px){.mock-main{padding-bottom:16px}.mock-wrap{margin-bottom:0}.hero-ctas .btn{width:100%}.card,.pain{display:grid;grid-template-columns:44px 1fr;gap:2px 14px;padding:20px}.card .ic,.pain .ic{grid-row:span 3;width:44px;height:44px;margin:0;align-self:start}.card h3,.pain h3{margin:0 0 .25em;align-self:center}.card .tag{justify-self:start}.mock-pills{display:none}.float-card{position:static;margin-top:12px}.mock-foot{grid-template-columns:1fr 1fr}.mock-foot .mini:last-child{grid-column:1/-1}}
 
 /* Problem */
 .grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
@@ -364,37 +364,32 @@ footer .small{font-size:.82rem;color:#7d90ab;margin-top:18px;border-top:1px soli
     <div class="mock-wrap" role="img" aria-label="Ilustração de tela do Tramita360 com dados fictícios: processo com responsável atual, linha do tempo de tramitação e vistoria registrada.">
       <span class="mock-tag">Ilustração · dados fictícios</span>
       <div class="mock" aria-hidden="true">
-        <div class="mock-bar"><i></i><i></i><i></i><span class="url">tramita360 · Processo 0000/2026</span></div>
+        <div class="mock-bar"><i></i><i></i><i></i><span class="url">tramita360 · Processo 2026.11.03-0008-SMGT</span></div>
         <div class="mock-body">
-          <div class="mock-side">
+          <div class="mock-topnav">
             <div class="logo"><span>Tramita<span class="doc">360</span></span></div>
-            <div class="it"><b></b>Atendimento</div>
-            <div class="it"><b></b>Minha caixa</div>
-            <div class="it on"><b></b>Processos</div>
-            <div class="it"><b></b>Ofícios</div>
-            <div class="it"><b></b>Vistorias e mapa</div>
-            <div class="it"><b></b>Acervo e OCR</div>
+            <div class="mock-pills"><span>Início</span><span class="on">Processos</span><span>Ofícios</span><span>Mapa</span><span>Vistorias</span></div>
+            <span class="mock-kbd">Ctrl+K</span>
           </div>
           <div class="mock-main">
             <div class="mock-head">
-              <div><h4>Processo nº 0000/2026</h4><small>Assunto: exemplo de requerimento</small></div>
-              <span class="badge b-blue">Em análise</span>
+              <div><h4>Processo nº 2026.11.03-0008-SMGT</h4><small>Assunto: certidão de uso e ocupação do solo (exemplo)</small></div>
+              <span class="badge b-blue">Em execução</span>
             </div>
             <div class="mock-resp">
-              <span class="avatar">SE</span>
-              <div><small style="color:#64748b">Responsável agora</small><br><b>Setor Exemplo · Servidor(a) fictício(a)</b></div>
+              <span class="avatar">ST</span>
+              <div><small style="color:#64748b">Responsável agora · 5 abas organizadas</small><br><b>Setor Técnico · Servidor(a) fictício(a)</b></div>
             </div>
             <ol class="tl">
-              <li class="ok"><span class="t">Protocolo aberto</span><small>Atendimento · dia 1</small></li>
-              <li class="ok"><span class="t">Recebido pelo setor técnico</span><small>Responsável assumiu ao receber</small></li>
-              <li class="back"><span class="t">Devolvido com motivo</span><small>“Falta anexar documento” · dia 3</small></li>
-              <li class="ok"><span class="t">Vistoria registrada em campo</span><small>3 fotos · ponto GPS · enviada ao voltar o sinal</small></li>
-              <li><span class="t">Aguardando emissão de documento</span><small>Selo + QR Code</small></li>
+              <li class="ok"><span class="t">Acolhida convertida em protocolo</span><small>Atendimento no balcão · checklist conferido</small></li>
+              <li class="ok"><span class="t">Recebido + tarefa paralela entre setores</span><small>Responsável assumiu ao receber · prazo automático</small></li>
+              <li class="ok"><span class="t">Vistoria registrada em campo (offline)</span><small>Fotos GPS · medidas por trechos · poligonal validada</small></li>
+              <li><span class="t">Assinatura eletrônica HMAC + Ofício</span><small>Prévia sem selo · conferência · QR Code verificável</small></li>
             </ol>
             <div class="mock-foot">
-              <div class="mini"><small>Anexos</small><b>4 PDFs</b></div>
-              <div class="mini"><small>Vistoria</small><b>Concluída</b></div>
-              <div class="mini"><small>Dossiê</small><b>Gerar PDF</b></div>
+              <div class="mini"><small>Ofícios</small><b>Assinado HMAC</b></div>
+              <div class="mini"><small>Poligonal</small><b>E/N em mm</b></div>
+              <div class="mini"><small>Dossiê</small><b>OCR + PDF</b></div>
             </div>
           </div>
         </div>
@@ -495,15 +490,15 @@ footer .small{font-size:.82rem;color:#7d90ab;margin-top:18px;border-top:1px soli
       <p>Funcionalidades que já rodam no dia a dia de uma secretaria municipal.</p>
     </div>
     <div class="grid-3">
-      <article class="card reveal"><div class="ic"><svg aria-hidden="true"><use href="#i-inbox"/></svg></div><h3>Atendimento e protocolo</h3><p>Acolhida e triagem no balcão com checklist de documentos obrigatórios; o número de protocolo nasce sem buracos na conversão.</p><span class="tag">v1.99.66</span></article>
+      <article class="card reveal"><div class="ic"><svg aria-hidden="true"><use href="#i-inbox"/></svg></div><h3>Atendimento e protocolo</h3><p>Acolhida prévia no balcão com checklist de documentos, e-mail, aviso LGPD e protocolo sem buracos (inclusive a pedido com confirmação).</p><span class="tag">v1.99.66</span></article>
       <article class="card reveal"><div class="ic"><svg aria-hidden="true"><use href="#i-history"/></svg></div><h3>Tramitação, tarefas e ofícios</h3><p>Um responsável por vez, tarefas paralelas entre setores e ofícios elaborados com numeração oficial, conferência e assinatura eletrônica.</p></article>
-      <article class="card reveal"><div class="ic"><svg aria-hidden="true"><use href="#i-camera"/></svg></div><h3>Vistoria e mapa em campo</h3><p>Fotos, GPS, medidas por trechos e desenho de polígono editável no celular, com precisão em milímetro e validação técnica.</p><span class="tag">Funciona sem sinal</span></article>
-      <article class="card reveal"><div class="ic"><svg aria-hidden="true"><use href="#i-qr"/></svg></div><h3>Assinatura eletrônica, selo e QR</h3><p>Prévia sem selo antes de emitir, assinatura eletrônica no sistema (código HMAC) e verificação pública de autenticidade pelo QR Code.</p></article>
-      <article class="card reveal"><div class="ic"><svg aria-hidden="true"><use href="#i-pdf"/></svg></div><h3>Modelos, certidões e dossiê PDF</h3><p>Certidões em numeração única, modelos de documento em formulário e o processo inteiro reunido em um único PDF.</p></article>
-      <article class="card reveal"><div class="ic"><svg aria-hidden="true"><use href="#i-search"/></svg></div><h3>Digitalização com OCR em português</h3><p>Leitura OCR de pastas escaneadas, separação de páginas, pré-preenchimento de fichas e busca dentro do texto de todos os PDFs.</p></article>
+      <article class="card reveal"><div class="ic"><svg aria-hidden="true"><use href="#i-camera"/></svg></div><h3>Vistoria e mapa em campo</h3><p>Fotos GPS, agendamento com hora, medidas por trechos (sem limite de vértices), polígono editável no celular, E/N em milímetro e validação técnica.</p><span class="tag">Funciona sem sinal</span></article>
+      <article class="card reveal"><div class="ic"><svg aria-hidden="true"><use href="#i-qr"/></svg></div><h3>Assinatura eletrônica, selo e QR</h3><p>Prévia sem selo antes de emitir, assinatura eletrônica interna com código HMAC (configurável por documento) e verificação pública pelo QR Code.</p></article>
+      <article class="card reveal"><div class="ic"><svg aria-hidden="true"><use href="#i-pdf"/></svg></div><h3>Modelos, certidões e dossiê PDF</h3><p>Certidões de Uso do Solo, Viabilidade e Acervo em numeração única, modelos de documento em formulário e dossiê completo em PDF.</p></article>
+      <article class="card reveal"><div class="ic"><svg aria-hidden="true"><use href="#i-search"/></svg></div><h3>Digitalização com OCR em português</h3><p>Leitura OCR de pastas escaneadas, separação de páginas por título, pré-preenchimento de fichas e busca dentro do texto de todos os PDFs.</p></article>
       <article class="card reveal"><div class="ic"><svg aria-hidden="true"><use href="#i-book"/></svg></div><h3>Acervo de títulos e certidões</h3><p>Consulta organizada a títulos, certidões e registros, com numeração única e fichas alimentadas pela digitalização.</p></article>
-      <article class="card reveal"><div class="ic"><svg aria-hidden="true"><use href="#i-archive"/></svg></div><h3>Arquivo físico e busca Ctrl+K</h3><p>Armários, prateleiras e empréstimos com foto, paleta global de busca (Ctrl+K) e interface adaptável com modo escuro suave.</p></article>
-      <article class="card reveal"><div class="ic"><svg aria-hidden="true"><use href="#i-user"/></svg></div><h3>Caixa do servidor e LGPD</h3><p>Fila pessoal com prazos, tarefas e assinaturas pendentes, visibilidade por setor, CPF mascarado e anonimização programada.</p></article>
+      <article class="card reveal"><div class="ic"><svg aria-hidden="true"><use href="#i-archive"/></svg></div><h3>Arquivo físico, Ctrl+K e modo escuro</h3><p>Armários, prateleiras e empréstimos com foto, busca global Ctrl+K com prévia interna e visual renovado com modo escuro suave.</p></article>
+      <article class="card reveal"><div class="ic"><svg aria-hidden="true"><use href="#i-user"/></svg></div><h3>Caixa do servidor e LGPD</h3><p>Fila pessoal com prazos, tarefas e assinaturas; visibilidade por setor, CPF mascarado fora de URLs/logs, histórico imutável e anonimização programada.</p></article>
     </div>
   </div>
 </section>
