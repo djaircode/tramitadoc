@@ -264,7 +264,7 @@ footer .small{font-size:.82rem;color:#7d90ab;margin-top:18px;border-top:1px soli
 .reveal.in{opacity:1;transform:none}
 .no-js .reveal{opacity:1;transform:none}
 
-/* Vídeo, apresentação e cronograma (v3) */
+/* Vídeo e apresentação */
 .video-wrap{position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow-lg);background:#000;aspect-ratio:16/9;max-width:1000px;margin-inline:auto}
 .video-wrap video{width:100%;height:100%;display:block}
 .present{display:grid;grid-template-columns:1.3fr .7fr;gap:40px;align-items:center}
@@ -333,7 +333,6 @@ footer .small{font-size:.82rem;color:#7d90ab;margin-top:18px;border-top:1px soli
         <li><a href="#gestores">Para gestores</a></li>
         <li><a href="#seguranca">Segurança</a></li>
         <li><a href="#video">Vídeo</a></li>
-        <li><a href="#cronograma">Cronograma</a></li>
         <li><a href="#faq">Dúvidas</a></li>
       </ul>
     </nav>
@@ -352,7 +351,7 @@ footer .small{font-size:.82rem;color:#7d90ab;margin-top:18px;border-top:1px soli
       <p class="lead">O Tramita360 é o sistema web de atendimento, protocolo, ofícios e tramitação de processos para órgãos públicos. Cada processo tem um responsável por vez, histórico completo, vistoria offline com GPS, assinatura eletrônica e documentos com selo e QR Code.</p>
       <div class="hero-ctas">
         <a class="btn btn-primary" href="#contato">Agendar uma demonstração</a>
-        <a class="btn btn-ghost" href="apresentacao/">Ver apresentação (v1.99.66)</a>
+        <a class="btn btn-ghost" href="apresentacao/index.html">Ver apresentação (v1.99.66)</a>
       </div>
       <ul class="hero-checks">
         <li><svg aria-hidden="true"><use href="#i-check"/></svg>Roda no navegador (claro e escuro)</li>
@@ -429,11 +428,11 @@ footer .small{font-size:.82rem;color:#7d90ab;margin-top:18px;border-top:1px soli
     <div>
       <span class="eyebrow">Apresentações · v1.99.66</span>
       <h2>Veja a apresentação do Tramita360</h2>
-      <p style="color:#b9c9df">Escolha entre a apresentação completa (30 telas com detalhes da v1.99.66 e versão para baixar em PDF) ou a apresentação animada v3 para reuniões rápidas. Use as setas, clique ou deslize; F abre em tela cheia.</p>
+      <p style="color:#b9c9df">Escolha entre a apresentação completa (29 telas com detalhes da v1.99.66 e versão para baixar em PDF) ou a apresentação animada v3 para reuniões rápidas. Use as setas, clique ou deslize; F abre em tela cheia.</p>
       <div class="ctas">
-        <a class="btn btn-primary" href="apresentacao/">Apresentação completa</a>
-        <a class="btn btn-ghost" href="apresentacao/v3/">Apresentação animada (v3)</a>
-        <a class="btn btn-ghost" href="apresentacao/Tramita360_Apresentacao.pdf" download>Baixar PDF (30 telas)</a>
+        <a class="btn btn-primary" href="apresentacao/index.html">Apresentação completa</a>
+        <a class="btn btn-ghost" href="apresentacao/v3/index.html">Apresentação animada (v3)</a>
+        <a class="btn btn-ghost" href="apresentacao/Tramita360_Apresentacao.pdf" download>Baixar PDF (29 telas)</a>
       </div>
     </div>
     <div class="qr reveal">
@@ -559,25 +558,6 @@ footer .small{font-size:.82rem;color:#7d90ab;margin-top:18px;border-top:1px soli
   </div>
 </section>
 
-<!-- CRONOGRAMA -->
-<section class="section" id="cronograma">
-  <div class="container">
-    <div class="section-head">
-      <span class="eyebrow">Cronograma 2026–2027</span>
-      <h2>Da produção à IA on-premise</h2>
-      <p>Metas de planejamento, que podem ser ajustadas conforme o uso real.</p>
-    </div>
-    <div class="crono">
-      <div class="phase p1 reveal"><span class="when">16/11 a 31/12/2026</span><h3>1 · Produção e testes assistidos</h3><p>O sistema entra em uso real, com acompanhamento de perto.</p><ul><li>Correções semanais</li><li>Treinamento por perfil</li><li>Testes de vistoria em campo</li><li>Coleta de feedback</li></ul></div>
-      <div class="phase p2 reveal"><span class="when">Janeiro/2027 · cerca de 1 mês</span><h3>2 · IA jurídica on-premise</h3><p>Em paralelo aos testes, a IA passa a rodar no servidor do próprio órgão.</p><ul><li>Preparo do servidor e da GPU</li><li>Escolha do modelo (candidatos: Jurema-7B, Qwen2.5-7B, Llama 3.1 8B)</li><li>Resumo de processo, sugestão de despacho e busca</li><li>Testes, ajustes e liberação</li></ul></div>
-      <div class="phase p3 reveal"><span class="when">Fevereiro/2027 em diante</span><h3>3 · Estabilização e evolução</h3><p>Acompanhamento do uso, correções e novas funções do roadmap.</p><ul><li>Versões mensais</li><li>Revisões de segurança e LGPD</li></ul></div>
-    </div>
-    <div class="milestones">
-      <div><b>16/11</b>Entrada em produção</div><div><b>11/12</b>Revisão de meio de ciclo</div><div><b>31/12</b>Versão estável e plano da IA</div><div><b>17/01</b>Modelo de IA escolhido</div><div><b>29/01</b>IA liberada</div>
-    </div>
-  </div>
-</section>
-
 <!-- EM BREVE -->
 <section class="section soft" id="em-breve">
   <div class="container">
@@ -648,7 +628,7 @@ footer .small{font-size:.82rem;color:#7d90ab;margin-top:18px;border-top:1px soli
   <div class="container">
     <div class="foot">
       <a class="logo" href="#topo" aria-label="Tramita360, voltar ao topo"><svg aria-hidden="true"><use href="#i-logo"/></svg><span>Tramita<span class="doc">360</span></span></a>
-      <div class="sign">Desenvolvido por <strong style="color:#fff">Djair S Almeida</strong> · Tramita360 v1.99.66 · <a href="apresentacao/" style="color:#5eead4">Apresentação</a> · <a href="apresentacao/v3/" style="color:#5eead4">v3</a> · <a href="apresentacao/Tramita360_Apresentacao.pdf" style="color:#5eead4" download>PDF</a></div>
+      <div class="sign">Desenvolvido por <strong style="color:#fff">Djair S Almeida</strong> · Tramita360 v1.99.66 · <a href="apresentacao/index.html" style="color:#5eead4">Apresentação</a> · <a href="apresentacao/v3/index.html" style="color:#5eead4">v3</a> · <a href="apresentacao/Tramita360_Apresentacao.pdf" style="color:#5eead4" download>PDF</a></div>
       <!-- TODO: e-mail definitivo -->
       <a href="mailto:contato@tramita360.com.br">contato@tramita360.com.br</a>
     </div>
@@ -672,6 +652,10 @@ footer .small{font-size:.82rem;color:#7d90ab;margin-top:18px;border-top:1px soli
     var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -40px 0px'});
     els.forEach(function(el){io.observe(el);});
   } else { els.forEach(function(el){el.classList.add('in');}); }
+  // Fallback: file:// ou observer que não disparou -> o que está na primeira dobra nunca fica invisível
+  function revelarVisiveis(){els.forEach(function(el){var r=el.getBoundingClientRect();if(r.top<innerHeight&&r.bottom>0)el.classList.add('in');});}
+  if(location.protocol==='file:'){els.forEach(function(el){el.classList.add('in');});}
+  else{setTimeout(revelarVisiveis,800);addEventListener('load',function(){setTimeout(revelarVisiveis,800);});}
 
   // Formulário -> mailto
   var CONTACT_EMAIL='contato@tramita360.com.br'; // TODO: trocar pelo e-mail real de contato
